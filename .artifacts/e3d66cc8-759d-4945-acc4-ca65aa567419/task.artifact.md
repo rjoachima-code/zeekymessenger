@@ -1,0 +1,7 @@
+- [x] Implement mandatory components for Default SMS app status
+    - [x] Create `SmsDeliverReceiver.kt`
+    - [x] Create `WapPushDeliverReceiver.kt`
+    - [x] Create `HeadlessSmsSendService.kt`
+    - [x] Update `AndroidManifest.xml` with system components and permissions
+- [x] Verify "Set as Default" functionality on device
+- [x] Create walkthrough

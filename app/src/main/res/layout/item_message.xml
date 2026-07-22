@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/messageContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingHorizontal="16dp"
+    android:paddingVertical="4dp">
+
+    <LinearLayout
+        android:id="@+id/bubbleLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/imageMessageMedia"
+            android:layout_width="240dp"
+            android:layout_height="wrap_content"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:visibility="gone"
+            android:layout_marginBottom="4dp"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Medium" />
+
+        <TextView
+            android:id="@+id/textMessageBody"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textAppearance="?attr/textAppearanceBodyLarge"
+            android:textColor="@color/white" />
+
+        <!-- Voice Note Player UI -->
+        <LinearLayout
+            android:id="@+id/layoutVoiceNote"
+            android:layout_width="200dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            android:paddingVertical="4dp">
+
+            <ImageButton
+                android:id="@+id/buttonPlayVoice"
+                android:layout_width="32dp"
+                android:layout_height="32dp"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:src="@android:drawable/ic_media_play"
+                app:tint="@color/white" />
+
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/voiceProgress"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginHorizontal="8dp"
+                app:trackColor="#40FFFFFF"
+                app:indicatorColor="@color/white" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:gravity="center_vertical"
+            android:layout_marginTop="2dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/textEdited"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/edited_label"
+                android:layout_marginEnd="4dp"
+                android:visibility="gone"
+                android:textAppearance="?attr/textAppearanceLabelSmall"
+                android:textColor="#808080"
+                android:textStyle="italic" />
+
+            <TextView
+                android:id="@+id/textMessageDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textAppearance="?attr/textAppearanceLabelSmall"
+                android:textColor="#B0B0B0" />
+
+            <ImageView
+                android:id="@+id/imageStatus"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_marginStart="4dp"
+                android:src="@android:drawable/checkbox_on_background"
+                android:visibility="gone"
+                app:tint="@color/electric_cyan" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- Undo Overlay -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/buttonUndo"
+        style="@style/Widget.Material3.Button.TonalButton"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:layout_gravity="end"
+        android:text="@string/undo_send"
+        android:textSize="10sp"
+        android:visibility="gone"
+        android:layout_marginTop="-4dp"
+        app:cornerRadius="16dp" />
+
+</LinearLayout>

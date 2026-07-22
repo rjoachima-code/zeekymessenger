@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Zeeky Messenger</string>
+    <string name="avatar_description">Avatar</string>
+    <string name="permission_denied">Permission denied.</string>
+    <string name="new_message">New Message</string>
+    <string name="filter_all">All</string>
+    <string name="filter_personal">Personal</string>
+    <string name="filter_otp">OTPs</string>
+    <string name="search_hint">Search messages&#8230;</string>
+    <string name="action_search">Search</string>
+    <string name="type_message">iMessage&#8230;</string>
+    <string name="edited_label">Edited</string>
+    <string name="undo_send">Cancel Send</string>
+    <string name="edit_message_title">Edit Message</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="typing_label">Typing&#8230;</string>
+    <string name="read_receipt">Read %s</string>
+
+    <!-- Onboarding Copy -->
+    <string name="welcome_headline">Your New Command Center for Chat.</string>
+    <string name="welcome_body">Experience lightning-fast SMS and encrypted chats in one beautiful space. To get started, let\'s set Zeeky as your default messenger.</string>
+    <string name="cta_start">Start Messaging</string>
+
+    <!-- 3-Step Interactive Tooltip Tour -->
+    <string name="tooltip_media_title">More than just text.</string>
+    <string name="tooltip_media_body">Tap here to express yourself with GIFs, stickers, and your own Photomojis.</string>
+
+    <string name="tooltip_safety_title">Ultimate Control.</string>
+    <string name="tooltip_safety_body">Long-press Send to schedule for later, or enjoy a 5-second window to recall any mistake.</string>
+
+    <string name="tooltip_custom_title">Make it Yours.</string>
+    <string name="tooltip_custom_body">Customize your vibe with per-contact colors, app-wide themes, and biometric locks.</string>
+
+    <string name="tooltip_next">Next</string>
+    <string name="tooltip_finish">Got it!</string>
+
+    <!-- Empty State Microcopy -->
+    <string name="empty_inbox_title">Quiet&#8230; for now.</string>
+    <string name="empty_inbox_body">Your conversations will live here once you start chatting!</string>
+
+    <string name="empty_archived_title">Nothing tucked away.</string>
+    <string name="empty_archived_body">Drag a conversation to the side to archive it for later.</string>
+
+    <string name="empty_blocked_title">Zero static.</string>
+    <string name="empty_blocked_body">You haven\'t blocked anyone yet.</string>
+</resources>

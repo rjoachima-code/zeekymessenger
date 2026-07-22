@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_void">#0A0A0C</color>
+    <color name="glass_white_10">#1AFFFFFF</color>
+    <color name="glass_white_20">#33FFFFFF</color>
+    <color name="electric_cyan">#06B6D4</color>
+    <color name="deep_blue">#2563EB</color>
+
+    <!-- Clean Canvas Palette -->
+    <color name="messenger_blue">#3b82f6</color>
+    <color name="light_gray_bg">#f3f4f6</color>
+    <color name="clean_white">#ffffff</color>
+    <color name="text_gray_900">#111827</color>
+    <color name="text_gray_700">#374151</color>
+    <color name="text_gray_600">#4b5563</color>
+    <color name="text_gray_500">#6b7280</color>
+    <color name="text_gray_400">#9ca3af</color>
+    <color name="bubble_received_gray">#e5e7eb</color>
+    <color name="input_gray_pill">#f3f4f6</color>
+    <color name="online_green">#22c55e</color>
+</resources>

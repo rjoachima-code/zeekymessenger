@@ -1,0 +1,14 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.ZeekyMessenger" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/clean_white</item>
+        <item name="android:statusBarColor">@color/clean_white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/clean_white</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <item name="colorPrimary">@color/messenger_blue</item>
+        <item name="colorSecondaryContainer">@color/light_gray_bg</item>
+        <item name="colorOnSecondaryContainer">@color/text_gray_700</item>
+    </style>
+</resources>
